@@ -4,7 +4,7 @@ Desenvolvedor de Software focado em soluções para telecomunicações, unindo a
 
 ---
 
-### Sistemas em Produção (Ten Internet)
+### Sistemas em Produção 
 
 Na [Ten Internet](https://github.com/teninternet), atuo no setor de Documentação e Projetos como responsável técnico pelo desenvolvimento de ferramentas internas:
 
