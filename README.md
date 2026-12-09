@@ -4,7 +4,7 @@ Desenvolvedor de Software focado em soluções para telecomunicações, unindo a
 
 ---
 
-### 💻 Sistemas em Produção 
+###  Sistemas em Produção 
 
 Atuando no setor de Documentação e Projetos de um provedor regional de telecomunicações (ISP), sou o responsável técnico pelo desenvolvimento de ferramentas internas:
 
@@ -14,13 +14,13 @@ Atuando no setor de Documentação e Projetos de um provedor regional de telecom
 
 ---
 
-### 🚀 Open Source
+###  Open Source
 
 - **[mirror-pulse](https://github.com/deyvideguilherme/mirror-pulse)**: Utilitário em Luau para Noctalia Shell (Wayland/Arch Linux) que monitora latência e sincronização de espelhos da `mirrorlist` do Pacman.
 
 ---
 
-### 🛠️ Tecnologias
+###  Tecnologias
 
 - **Linguagens & Frameworks:** TypeScript, Next.js, React, PHP (Laravel), Python (FastAPI)
 - **Banco de Dados & Infraestrutura:** PostgreSQL 16, SQLite, Proxmox VE, LXC/Docker, Linux, Nginx, GitHub Actions, MikroTik RouterOS
